@@ -1,0 +1,27 @@
+{
+  "formato": "vertical",
+  "nombre": "Pulso",
+  "direccion": "Calle Mayor 18, Hialeah",
+  "textos": {
+    "inicio": [
+      "Hoy sí",
+      "entrenas."
+    ],
+    "boton": "Empezar",
+    "vuelo": "Cada paso cuenta."
+  },
+  "colores": {
+    "fondo": "#0B0B10",
+    "ruta": "#C3F63C",
+    "ciudad": "#5B5F73",
+    "ola": "#FF3D6E",
+    "destello": "#C3F63C",
+    "texto": "#FFF9F2"
+  },
+  "tiempos": {
+    "telefono": 2.8,
+    "vuelo": 4.2,
+    "ola": 1.6,
+    "cierre": 1.4
+  }
+}

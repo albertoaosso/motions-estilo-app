@@ -1,0 +1,27 @@
+{
+  "formato": "vertical",
+  "nombre": "Nocturna",
+  "direccion": "Avenida Central 45, Miami",
+  "textos": {
+    "inicio": [
+      "La noche",
+      "es tuya."
+    ],
+    "boton": "Iniciar",
+    "vuelo": "Sigue la luz."
+  },
+  "colores": {
+    "fondo": "#060822",
+    "ruta": "#41EDFF",
+    "ciudad": "#5454FF",
+    "ola": "#FF437F",
+    "destello": "#FFB651",
+    "texto": "#F6FBFF"
+  },
+  "tiempos": {
+    "telefono": 2.8,
+    "vuelo": 4.2,
+    "ola": 1.6,
+    "cierre": 1.4
+  }
+}

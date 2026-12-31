@@ -1,0 +1,27 @@
+{
+  "formato": "vertical",
+  "nombre": "Casa Norte",
+  "direccion": "Avenida Norte 300, Doral",
+  "textos": {
+    "inicio": [
+      "Tu casa",
+      "te espera."
+    ],
+    "boton": "Ver casas",
+    "vuelo": "Más cerca de todo."
+  },
+  "colores": {
+    "fondo": "#04151A",
+    "ruta": "#5BFFC9",
+    "ciudad": "#1F8A8C",
+    "ola": "#2FD6FF",
+    "destello": "#F4FFB0",
+    "texto": "#FFF9F2"
+  },
+  "tiempos": {
+    "telefono": 2.8,
+    "vuelo": 4.2,
+    "ola": 1.6,
+    "cierre": 1.4
+  }
+}

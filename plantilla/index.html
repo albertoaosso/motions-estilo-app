@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<title>Película en tu pantalla</title>
+<link rel="icon" href="data:,">
+<style>
+  @font-face{font-family:Poppins;src:url(./fuentes/Poppins-Bold.ttf);font-weight:700}
+  @font-face{font-family:Poppins;src:url(./fuentes/Poppins-Medium.ttf);font-weight:500}
+  body{margin:0;background:#060822} canvas{display:block;width:100%}
+</style>
+<canvas id="c"></canvas>
+<script type="module">
+  const enviar = (ruta,body) => fetch(ruta,{method:'POST',body});
+  try {
+    const {foto} = await import('./main.js');
+    const {inicio,fin} = await (await fetch('./tramo')).json();
+    for(let n=inicio;n<fin;n++){
+      const lienzo = foto(n/60);
+      const jpeg = await new Promise(ok=>lienzo.toBlob(ok,'image/jpeg',.97));
+      if(!jpeg || !(await enviar('./cuadro/'+n,jpeg)).ok) throw Error('Falló el cuadro '+n);
+    }
+  } catch(error) {
+    await enviar('./error',String(error)+'\n'+error.stack);
+  }
+</script>
+</html>

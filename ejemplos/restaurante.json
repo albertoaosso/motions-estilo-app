@@ -1,0 +1,27 @@
+{
+  "formato": "vertical",
+  "nombre": "La Esquina",
+  "direccion": "Calle del Sol 120, Miami",
+  "textos": {
+    "inicio": [
+      "¿Hambre",
+      "a esta hora?"
+    ],
+    "boton": "Pedir",
+    "vuelo": "Ya va en camino."
+  },
+  "colores": {
+    "fondo": "#1A0710",
+    "ruta": "#FFB03A",
+    "ciudad": "#B23A5E",
+    "ola": "#FF4A2E",
+    "destello": "#FFD35C",
+    "texto": "#FFF9F2"
+  },
+  "tiempos": {
+    "telefono": 2.8,
+    "vuelo": 4.2,
+    "ola": 1.6,
+    "cierre": 1.4
+  }
+}
